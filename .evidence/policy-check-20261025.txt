@@ -1,0 +1,22 @@
+
+[dsh-vision-policy] 离线自测
+
+  ✓ 两个工具都没有时返回空串
+  ✓ 只有 read_image 时也返回空串（没有委派工具就没有这段）
+  ✓ 工具齐全时产出正文
+  ✓ 正文明确要求自己读图
+  ✓ 明确禁止为了看图去委派
+  ✓ 声明 read_image 可用
+  ✓ 委派时要求绝对路径
+  ✓ 点名委派工具
+  ✓ 可用时不说「不可用」
+  ✓ 缺 read_image 时明确说这条路看不了图
+  ✓ 仍给出委派工具名
+  ✓ 缺 read_image 时不给「直接传路径」的误导
+  ✓ both 不含 undefined
+  ✓ both 不含模板残留
+  ✓ delegatedOnly 不含 undefined
+  ✓ delegatedOnly 不含模板残留
+
+结果：16 通过 / 0 失败
+

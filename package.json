@@ -1,0 +1,23 @@
+{
+  "name": "dsh-vision-policy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "在系统提示里写清「有多模态能力就直接 read_image 看图，不要为了看图去调子代理」；subagent_vision 只在路由读不了图或图片极多需要隔离上下文时才用。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
